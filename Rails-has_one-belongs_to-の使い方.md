@@ -1,3 +1,4 @@
+投稿日 2021年07月22日
 # has_one belongs_toとは
 
 従属する側のモデルに belongs_to を記述し、
